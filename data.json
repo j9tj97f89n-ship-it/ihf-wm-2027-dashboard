@@ -1,0 +1,439 @@
+{
+  "updated": "26.12.2026 · Entwurf 4",
+  "cities": {
+    "MAG": {
+      "name": "Magdeburg",
+      "hotel": {
+        "name": "Dorint Herrenkrug Parkhotel Magdeburg",
+        "address": "Herrenkrug 3, 39114 Magdeburg",
+        "website": "https://hotel-magdeburg.dorint.com/de/anreise-kontakt"
+      },
+      "arena": {
+        "name": "GETEC Arena",
+        "address": "Berliner Chaussee 32, 39114 Magdeburg"
+      },
+      "note": "Hotel: Hauptbahnhof ca. 6 km, Bahnhof Herrenkrug ca. 900 m. B1 / Herrenkrugstraße / Herrenkrug-Allee. Transferdetails folgen.",
+      "matchDays": [
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027",
+        "19.01.2027",
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027",
+        "28.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen F und H; President’s Cup"
+    },
+    "HAN": {
+      "name": "Hannover",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "ZAG Arena",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027"
+      ],
+      "stage": "Hauptrunde · Gruppen III und IV"
+    },
+    "KIE": {
+      "name": "Kiel",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "MERKUR Ostseehalle",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027",
+        "19.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen E und G"
+    },
+    "COL": {
+      "name": "Köln",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "LANXESS arena",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "20.01.2027",
+        "21.01.2027",
+        "22.01.2027",
+        "23.01.2027",
+        "24.01.2027",
+        "25.01.2027",
+        "26.01.2027",
+        "27.01.2027",
+        "29.01.2027",
+        "31.01.2027"
+      ],
+      "stage": "Hauptrunde · Gruppen I und II; Finalrunde"
+    },
+    "MUC": {
+      "name": "München",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "SAP Garden",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen A und C"
+    },
+    "STU": {
+      "name": "Stuttgart",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "Porsche-Arena",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen.",
+      "matchDays": [
+        "13.01.2027",
+        "14.01.2027",
+        "15.01.2027",
+        "16.01.2027",
+        "17.01.2027",
+        "18.01.2027"
+      ],
+      "stage": "Vorrunde · Gruppen B und D"
+    },
+    "FRA": {
+      "name": "Frankfurt",
+      "hotel": {
+        "name": "",
+        "address": ""
+      },
+      "arena": {
+        "name": "",
+        "address": ""
+      },
+      "note": "Hotel, Halle und Anreisedetails folgen."
+    }
+  },
+  "delegates": [
+    {
+      "name": "Teodoro Adjemian",
+      "country": "ARG",
+      "pr": "MUC",
+      "mr": "HAN",
+      "fr": "COL"
+    },
+    {
+      "name": "Luciano Zabala",
+      "country": "ARG",
+      "pr": "KIE",
+      "mr": "MAG",
+      "fr": ""
+    },
+    {
+      "name": "Arijana Vojic",
+      "country": "BIH",
+      "pr": "MUC",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Esilo de Mello",
+      "country": "BRA",
+      "pr": "MUC",
+      "mr": "",
+      "fr": ""
+    },
+    {
+      "name": "Mihail Bashev",
+      "country": "BUL",
+      "pr": "STU",
+      "mr": "",
+      "fr": ""
+    },
+    {
+      "name": "Mamoudou Diabate",
+      "country": "CIV",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Boris Milosevic",
+      "country": "CRO",
+      "pr": "MAG",
+      "mr": "MAG",
+      "fr": "COL"
+    },
+    {
+      "name": "Martin Gjeding",
+      "country": "DEN",
+      "pr": "MUC",
+      "mr": "COL",
+      "fr": ""
+    },
+    {
+      "name": "Jorn Moller Nielsen",
+      "country": "DEN",
+      "pr": "ALL",
+      "mr": "COL",
+      "fr": ""
+    },
+    {
+      "name": "Per Olesen",
+      "country": "DEN",
+      "pr": "STU",
+      "mr": "COL",
+      "fr": "COL"
+    },
+    {
+      "name": "Moustafa Elmoamly",
+      "country": "EGY",
+      "pr": "MAG",
+      "mr": "",
+      "fr": ""
+    },
+    {
+      "name": "Antonio Martin",
+      "country": "ESP",
+      "pr": "MAG",
+      "mr": "MAG",
+      "fr": ""
+    },
+    {
+      "name": "Laurent Reveret",
+      "country": "FRA",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Jutta Ehrmann",
+      "country": "GER",
+      "pr": "STU",
+      "mr": "HAN",
+      "fr": "COL"
+    },
+    {
+      "name": "Lars Geipel",
+      "country": "GER",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Kay Holm",
+      "country": "GER",
+      "pr": "MAG",
+      "mr": "MAG",
+      "fr": "COL"
+    },
+    {
+      "name": "Mitra Noori",
+      "country": "IRI",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Seok Lee",
+      "country": "KOR",
+      "pr": "MUC",
+      "mr": "COL",
+      "fr": "COL"
+    },
+    {
+      "name": "Viktoriia Alpaidze",
+      "country": "LAT",
+      "pr": "MAG",
+      "mr": "MAG",
+      "fr": ""
+    },
+    {
+      "name": "Oyvind Togstad",
+      "country": "NOR",
+      "pr": "MAG",
+      "mr": "COL",
+      "fr": "COL"
+    },
+    {
+      "name": "Joanna Brehmer",
+      "country": "POL",
+      "pr": "STU",
+      "mr": "COL",
+      "fr": ""
+    },
+    {
+      "name": "Anja Freser",
+      "country": "SLO",
+      "pr": "MUC",
+      "mr": "COL",
+      "fr": "COL"
+    },
+    {
+      "name": "Jovan Popadic",
+      "country": "SRB",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": "COL"
+    },
+    {
+      "name": "Felix Rätz",
+      "country": "SUI",
+      "pr": "MUC",
+      "mr": "COL",
+      "fr": ""
+    },
+    {
+      "name": "Henrik Mäkinen",
+      "country": "SWE",
+      "pr": "STU",
+      "mr": "COL",
+      "fr": ""
+    },
+    {
+      "name": "Ramzi Khenissi",
+      "country": "TUN",
+      "pr": "KIE",
+      "mr": "HAN",
+      "fr": ""
+    },
+    {
+      "name": "Samir Makhlouf",
+      "country": "TUN",
+      "pr": "MAG",
+      "mr": "MAG",
+      "fr": "COL"
+    },
+    {
+      "name": "Saleh Binashour",
+      "country": "UAE",
+      "pr": "STU",
+      "mr": "COL",
+      "fr": ""
+    }
+  ],
+  "training": [
+    {
+      "date": "09.01.2027",
+      "title": "Anreise & Registrierung",
+      "detail": "Ankunft Frankfurt. Hotel und Anreiseinformationen folgen."
+    },
+    {
+      "date": "10.01.2027",
+      "title": "Lehrgangstag 1",
+      "detail": "Programm und Uhrzeiten folgen mit dem Lehrgangsplan."
+    },
+    {
+      "date": "11.01.2027",
+      "title": "Lehrgangstag 2",
+      "detail": "Programm und Uhrzeiten folgen mit dem Lehrgangsplan."
+    },
+    {
+      "date": "12.01.2027",
+      "title": "Weiterreise zu den Spielorten",
+      "detail": "Ausschließlich Weiterreise zu den jeweiligen Spielorten; Zeiten und Verkehrsmittel folgen."
+    }
+  ],
+  "updates": [
+    {
+      "date": "26.12.2026",
+      "title": "Spieltage und TD-Zuordnung ergänzt",
+      "text": "Spieltage nach offiziellem DHB-WM-Spielplan, TD-Namen nach IHF Information Letter #3. Änderungen vorbehalten."
+    },
+    {
+      "date": "26.12.2026",
+      "title": "QR-Code vorbereitet",
+      "text": "QR-Code für die geplante GitHub-Pages-Adresse ergänzt. Veröffentlichung steht noch aus."
+    },
+    {
+      "date": "26.12.2026",
+      "title": "Bekleidungsfarben ergänzt",
+      "text": "Shirtfarben nach IHF Clothing Schedule: Dunkelblau, Grau und Weiß im dreitägigen Wechsel."
+    },
+    {
+      "date": "26.12.2026",
+      "title": "Dashboard-Grundstruktur erstellt",
+      "text": "Magdeburg als Master angelegt. Lehrgangstage und Delegiertengruppen vorbereitet. Weitere Hotels, Hallen und Zeiten folgen."
+    }
+  ],
+  "clothing": {
+    "1": {
+      "color": "Dunkelblau",
+      "hex": "#14254f",
+      "days": [
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31
+      ]
+    },
+    "2": {
+      "color": "Grau",
+      "hex": "#b8b8b8",
+      "days": [
+        11,
+        14,
+        17,
+        20,
+        23,
+        26,
+        29
+      ]
+    },
+    "3": {
+      "color": "Weiß",
+      "hex": "#ffffff",
+      "days": [
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30
+      ]
+    }
+  }
+}
